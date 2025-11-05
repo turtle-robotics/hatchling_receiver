@@ -60,12 +60,29 @@ class NetController {
          */
         float getJoy1Y();
 
-
         /**
          * @brief returns whether or not the left joystick is clicked down
          * @return returns true when held down, false otherwise
          */
         bool getJoy1Z();
+
+        /**
+         * @brief returns the right joystick's x value
+         * @return a float in the range [-1, 1]
+         */
+        float getJoy2X();
+
+        /**
+         * @brief returns the right joystick's y value
+         * @return a float in the range [-1, 1]
+         */
+        float getJoy2Y();
+
+        /**
+         * @brief returns whether or not the right joystick is clicked down
+         * @return returns true when held down, false otherwise
+         */
+        bool getJoy2Z();
 
 
 
@@ -98,16 +115,28 @@ class NetController {
         bool getY();
 
         /**
-         * @brief returns whether or not the R button is pressed down
+         * @brief returns whether or not the left trigger is pressed down
          * @return a boolean, true if held down, false otherwise
          */
-        bool getR();
+        bool getLt();
 
         /**
-         * @brief returns whether or not the L button is pressed down 
+         * @brief returns whether or not the left bumper is pressed down 
          * @return a boolean, true if held down, false otherwise
          */
-        bool getL();
+        bool getLb();
+
+        /**
+         * @brief returns whether or not the right trigger is pressed down
+         * @return a boolean, true if held down, false otherwise
+         */
+        bool getRt();
+
+        /**
+         * @brief returns whether or not the right bumper is pressed down 
+         * @return a boolean, true if held down, false otherwise
+         */
+        bool getRb();
 
         
 
