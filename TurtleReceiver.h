@@ -8,17 +8,12 @@
 /// @cond
 typedef struct struct_message {
     
-    float j1x;
-    float j1y;
-    bool j1z;
+    float j1x; float j1y; bool j1z;
+    float j2x; float j2y; bool j2z;
   
-    bool butA;
-    bool butB;
-    bool butX;
-    bool butY;
+    bool butX; bool butY; bool butA; bool butB;
 
-    bool butR;
-    bool butL;
+    bool butLt; bool butLb; bool butRt; bool butRb;
 
   } struct_message;
 /// @endcond
