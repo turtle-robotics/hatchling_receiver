@@ -25,8 +25,6 @@ class NetController {
         // setting to display debug messages or not
         static bool displayDebugMessages;
 
-        
-
     public:
         /**
          * @brief     Creates a "network controller" - basically a receiver for your HURC. Make sure to call controllerSetup() in your setup() function before using trying to get any inputs
@@ -79,16 +77,11 @@ class NetController {
          */
         bool getJoy2Z();
 
-
-
-
-
         /**
          * @brief returns whether or not the A button is pressed down (Xbox layout)
          * @return a boolean, true if held down, false otherwise
          */
         bool getA();
-
 
         /**
          * @brief returns whether or not the B button is pressed down (Xbox layout)
@@ -101,7 +94,6 @@ class NetController {
          * @return a boolean, true if held down, false otherwise
          */
         bool getX();
-
 
         /**
          * @brief returns whether or not the Y button is pressed down (Xbox layout)
