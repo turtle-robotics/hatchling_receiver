@@ -17,7 +17,7 @@ void OnDataRecv(const uint8_t * mac, const uint8_t *incomingData, int len) {
     Serial.printf("joy1: %.2f %.2f %d  buttons: %d %d %d %d %d %d\n", controllerData.j1x, controllerData.j1y, controllerData.j1z, 
       controllerData.j2x, controllerData.j2y, controllerData.j2z,
       controllerData.butX, controllerData.butY, controllerData.butA, controllerData.butB,
-      controllerData.butLt, controllerData.butLb, controllerData.butRt, controllerData.butRb); // bro this line is a mess there must be a better way
+      controllerData.butLt, controllerData.butLb, controllerData.butRt, controllerData.butRb, controllerData.butDpad); // bro this line is a mess there must be a better way
   }
 
 }
@@ -71,6 +71,9 @@ bool NetController::getR(){
 }
 bool NetController::getL(){
   return controllerData.butL;
+}
+bool NetController::getDpad(){
+  return controllerData.butDpad;
 }
 
 

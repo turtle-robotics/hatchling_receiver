@@ -13,7 +13,7 @@ typedef struct struct_message {
   
     bool butX; bool butY; bool butA; bool butB;
 
-    bool butLt; bool butLb; bool butRt; bool butRb;
+    bool butLt; bool butLb; bool butRt; bool butRb; bool butDpad;
 
   } struct_message;
 /// @endcond
@@ -133,9 +133,11 @@ class NetController {
          */
         bool getRb();
 
-        
-
-
+        /**
+         * @brief returns whether or not the right bumper is pressed down 
+         * @return a boolean, true if held down, false otherwise
+         */
+        bool getDpad();
 };
 
 /**
